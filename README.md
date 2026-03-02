@@ -1,5 +1,7 @@
 # Analysis-of-Brazilian-Ecommerce-python-
+
 **Brazilian E-commerce Exploratory Data Analysis (EDA)**
+
 This project performs a comprehensive Exploratory Data Analysis (EDA) on the Brazilian E-commerce (Olist) dataset. It utilizes Python to uncover business insights regarding customer behavior, seller performance, logistics, and product trends.
 
 
@@ -11,6 +13,7 @@ Libraries: Pandas, NumPy, Matplotlib, Seaborn
 
 
 **📊 Key Business Insights**
+
 The analysis covers 40+ questions categorized into Basic, Intermediate, and Advanced levels, 
 including:
 
@@ -35,12 +38,19 @@ Payment Trends: Credit cards are the dominant payment type, and over 51,000 orde
 
 **📂 Datasets Used**
 The analysis integrates 9 tables from the Olist dataset:
+
 olist_orders_dataset.csv
+
 olist_customers_dataset.csv
+
 olist_order_items_dataset.csv
+
 olist_products_dataset.csv
+
 olist_sellers_dataset.csv
+
 olist_order_payments_dataset.csv
+
 olist_order_reviews_dataset.csv
 
 olist_geolocation_dataset.csv
